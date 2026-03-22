@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# SQLite (gerado localmente; ver DB_PATH no README)
+data/*.sqlite
+data/*.sqlite-journal
+data/*.sqlite-wal
+data/*.sqlite-shm
+
+# Test / coverage
+coverage/
+
+# Environment
+.env
+.env*.local
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE / editor local
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+.agents/
+skills-lock.json
